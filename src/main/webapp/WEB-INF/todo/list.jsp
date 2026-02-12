@@ -6,6 +6,7 @@
   To change this template use File | Settings | File Templates.
 --%>
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
 <html>
 <head>
     <title>목록화면</title>
@@ -13,7 +14,9 @@
 <body>
 <h1>목록화면</h1>
 <br>
-<div><a href="/todo/register">글쓰기</a></div>
+<div>
+    <a href="/todo/register">글쓰기</a>
+</div>
 <br>
 <ul>
     <c:forEach var="dto" items="${dtoList}">
@@ -25,5 +28,8 @@
         </li>
     </c:forEach>
 </ul>
+<form action="/logout" method="post">
+    <button>로그아웃</button>
+</form>
 </body>
 </html>

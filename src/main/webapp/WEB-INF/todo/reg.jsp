@@ -13,8 +13,10 @@
 <body>
 <h1>글쓰기화면</h1>
 <br>
-<a href="/todo/list">목록</a>
-<br><br>
+<div>
+    <a href="/todo/list">목록</a>
+</div>
+<br>
 <form action="/todo/register" method="post">
     <div>
         <input type="text" name="title" id="" placeholder="제목을 입력해주세요">

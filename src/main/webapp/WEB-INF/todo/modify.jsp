@@ -6,6 +6,7 @@
   To change this template use File | Settings | File Templates.
 --%>
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
 <html>
 <head>
     <title>수정화면</title>
@@ -13,7 +14,9 @@
 <body>
 <h1>수정화면</h1>
 <br>
-<a href="/todo/list">목록</a>
+<div>
+    <a href="/todo/list">목록</a>
+</div>
 <br>
 <form id="form1" action="/todo/update" method="post">
     <div>
@@ -28,6 +31,7 @@
     <div>
         <input type="checkbox" name="finished" ${dto.finished ? "checked" : ""}>
     </div>
+    <br>
     <div>
         <button type="submit">수정</button>
     </div>
